@@ -1,0 +1,34 @@
+{
+  "papers": [
+    {
+      "url": "https://doi.org/10.1007/s10957-021-01820-3",
+      "title": "Quartic First-Order Methods for Low-Rank Minimization",
+      "authors": "Radu-Alexandru Dragomir, Alexandre d’Aspremont, Jérôme Bolte",
+      "year": "2021"
+    },
+    {
+      "url": "https://doi.org/10.1137/18m1224568",
+      "title": "Sharpness, Restart, and Acceleration",
+      "authors": "Vincent Roulet, Alexandre d’Aspremont",
+      "year": "2020"
+    },
+    {
+      "url": "https://doi.org/10.1007/978-3-030-22629-9_8",
+      "title": "Gradient Methods for Problems with Inexact Model of the Objective",
+      "authors": "Fedor Sergeevich Stonyakin, Darina Dvinskikh, Pavel Evgenyevich Dvurechensky, Alexey Kroshnin, Olesya Kuznetsova, Artem Agafonov, Alexander Vladimirovich Gasnikov, Alexander Tyurin, César A. Uribe, Dmitry Arkad'evich Pasechnyuk, Sergei Yuriovich Artamonov",
+      "year": "2019"
+    },
+    {
+      "url": "https://doi.org/10.1007/s10107-013-0677-5",
+      "title": "First-order methods of smooth convex optimization with inexact oracle",
+      "authors": "Olivier Devolder, François Glineur, Yurii E. Nesterov",
+      "year": "2013"
+    },
+    {
+      "url": "https://doi.org/10.1287/moor.2016.0817",
+      "title": "A Descent Lemma Beyond Lipschitz Gradient Continuity: First-Order Methods Revisited and Applications",
+      "authors": "Heinz H. Bauschke, Jérôme Bolte, Marc Teboulle",
+      "year": "2016"
+    }
+  ]
+}
