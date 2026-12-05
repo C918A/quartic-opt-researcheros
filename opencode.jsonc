@@ -1,0 +1,19 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "samcs/ai-pro",
+  "providers": {
+    "samcs": {
+      "name": "SAMCS AI Gateway",
+      "env": ["SAMCS_API_KEY"],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://ai-gateway.samcs.ru/v1"
+      },
+      "models": {
+        "ai-pro": {
+          "name": "AI Pro"
+        }
+      }
+    }
+  }
+}

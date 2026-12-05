@@ -1,0 +1,12 @@
+{
+  "rows": 60,
+  "all_final_f_positive_finite": true,
+  "repeat_hashes_equal": true,
+  "sha256": {
+    "data\\restart_results.csv": "cb29a260570720d0bf5f71dcb521b34e8cd0a2e9ead5f6ffd92c37944ce29696",
+    "results\\results.txt": "671341894030b5adeb0f436be96594b005a9b38ad90a6f18852419b18717f0ab",
+    "results\\summary.json": "ede5603af3520fd0504a2af5180d8af202da9229feef0fa2f99c1c1af09887bd"
+  },
+  "verdict": "supported",
+  "verdict_rule_passed": true
+}
