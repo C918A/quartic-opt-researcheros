@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 .env
+koi-structure/
+.koi-sync-worktree/
+.koi-sync-bootstrap/
